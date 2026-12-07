@@ -18,12 +18,15 @@
 %
 isMexCodesAvailable = true;
 
-if  exist('./+saivdr/','dir') == 7
+% The folder of this file is the root, so that setpath works from any
+% current folder (e.g., when the package is installed as an add-on)
+rootdir = fileparts(mfilename('fullpath'));
+if  exist(fullfile(rootdir,'+saivdr'),'dir') == 7
     envname = 'SAIVDR_ROOT';
     if strcmp(getenv(envname),'')
-        setenv(envname,pwd)
+        setenv(envname,rootdir)
     end
-    addpath(fullfile(getenv(envname),'.'))
+    addpath(getenv(envname))
     sdirmexcodes = fullfile(getenv(envname),'mexcodes');
     if isMexCodesAvailable
         addpath(sdirmexcodes)
@@ -31,6 +34,5 @@ if  exist('./+saivdr/','dir') == 7
         rmpath(sdirmexcodes)
     end
 else
-    error(['Move to the root directory of SaivDr Toolbox ' ...
-           'before executing setpath.']);
+    error(['The folder +saivdr is not found in ' rootdir '.']);
 end
