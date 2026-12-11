@@ -1,4 +1,9 @@
-# SaivDr Package for MATLAB/Simulink
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/saivdr_logo_dark.png">
+    <img src="docs/images/saivdr_logo.png" alt="SaivDr" width="480">
+  </picture>
+</h1>
 
 [![View SaivDr Package on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://jp.mathworks.com/matlabcentral/fileexchange/45084-saivdr-package)
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=msiplab/SaivDr)
