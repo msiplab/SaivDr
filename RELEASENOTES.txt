@@ -3,6 +3,9 @@
 - Unreleased (after SaivDr20261206)
 -- (Minor) setpath works from any current folder, taking the folder of setpath.m as the root (e.g., when the package is installed as an add-on)
 --- setpath.m
+-- (Minor) Reorganized README.md with badges, figures, a quick start for MATLAB and PyTorch and a table of the contents, fixed typos, and added the script that generates the figures
+--- README.md
+--- docs/images, docs/saivdr_readme_figures.m
 
 - SaivDr20261206 (4.3.0.0)
 -- (Major) Added the boundary operation 'Termination' to the 2-D and 3-D NSOLT intermediate rotation layers, in addition to the default 'Circular'
